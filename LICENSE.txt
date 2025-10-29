@@ -1,0 +1,62 @@
+InveStier - Commercial Template License
+
+Copyright (c) 2024 [Your Name/Company Name]
+
+TERMS AND CONDITIONS
+
+1. GRANT OF LICENSE
+   The purchaser is granted a non-exclusive license to use this template
+   ("InveStier") for commercial and personal projects.
+
+2. PERMITTED USES
+   - Create unlimited end products for yourself or clients
+   - Modify and customize the template as needed
+   - Use in commercial projects and charge end users
+   - Use in SaaS applications
+
+3. RESTRICTIONS
+   - You may NOT redistribute or resell the template itself
+   - You may NOT make the template available for download
+   - You may NOT share the source code publicly
+   - You may NOT claim the template as your own original work
+
+4. TYPES OF LICENSES
+
+   REGULAR LICENSE ($29-$79):
+   - Use in one end product (website/app)
+   - End product is not for sale to end users
+   - Personal or client projects
+
+   EXTENDED LICENSE ($99-$299):
+   - Use in unlimited end products
+   - End products can be sold to end users
+   - SaaS and subscription-based services
+   - Unlimited client projects
+
+5. WARRANTY DISCLAIMER
+   THE TEMPLATE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
+   OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+   NONINFRINGEMENT.
+
+6. LIMITATION OF LIABILITY
+   IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR
+   ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF
+   CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+   WITH THE TEMPLATE OR THE USE OR OTHER DEALINGS IN THE TEMPLATE.
+
+7. SUPPORT
+   [Choose one based on your offering]
+   - No support included (Regular License)
+   - 6 months email support included (Extended License)
+   - Priority support and updates for 1 year (Premium License)
+
+8. UPDATES
+   Updates are provided at the discretion of the seller. No guarantee
+   of updates or new features is made.
+
+For questions about licensing, contact: [your-email@example.com]
+
+---
+
+Purchase of this template constitutes acceptance of these terms.
